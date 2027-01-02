@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: ActivityPoll
 Shortname: activitypoll
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/activitypoll/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/1
 Editor: Evan Prodromou, evan@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: ActivityPoll is a proper subset of ActivityPub that excludes activity delivery, making it easier to implement for static Web sites or content management systems. It meets an equivalent need to RSS or Atom feeds.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/b06c/fep-b06c.md">FEP-b06c</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/b06c">FEP-b06c</a>
@@ -389,7 +389,7 @@ Read-only, poll-based syndication feeds are a common pattern on the Web. [RSS 1.
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
