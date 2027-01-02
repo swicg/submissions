@@ -46,7 +46,8 @@ jobs:
             rm "_site/$specification/index.bs"
             uvx --from "bikeshed==$BIKESHED_VERSION" bikeshed --die-on=warning spec "$source" "_site/$specification/index.html"
           done
-          python3 .github/scripts/build-index.py _site
+          # Landing page: render README.md (plus a generated list of built specs)
+          uv run --with markdown2 python .github/scripts/build-index.py
           touch _site/.nojekyll
       - name: Upload GitHub Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
