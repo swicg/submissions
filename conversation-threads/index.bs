@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Conversation Threads
 Shortname: conversation-threads
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/conversation-threads/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/5
 Editor: Evan Prodromou, evan@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: This FEP defines a way to identify the conversation thread of an object with Activity Streams 2.0.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/76ea/fep-76ea.md">FEP-76ea</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/76ea">FEP-76ea</a>
@@ -402,7 +402,7 @@ Some implementations of ActivityPub use the `context` property to represent the 
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
