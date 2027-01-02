@@ -24,6 +24,9 @@ jobs:
         with:
           version: "0.13.14"
           python-version: "3.14"
+          # Nothing to cache: bikeshed is installed ephemerally via `uvx`,
+          # so there is no requirements file for the cache to key on.
+          enable-cache: false
       - name: Build specifications and collect assets
         env:
           # Repo-local Bikeshed config registers the socialcg group and its
