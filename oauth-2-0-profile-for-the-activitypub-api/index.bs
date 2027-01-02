@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: OAuth 2.0 Profile for the ActivityPub API
 Shortname: oauth-2-0-profile-for-the-activitypub-api
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/oauth-2-0-profile-for-the-activitypub-api/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/10
 Editor: Evan Prodromou, evanp@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: This FEP defines a mechanism for using an ActivityPub object ID as the `client_id` in the OAuth 2.0 authorization code flow.  (An earlier version defined a full profile for using OAuth 2.0 with the ActivityPub API, but this version has been abbreviated to focus only on the client ID mechanism. The title has been retained to accommodate FEP tooling.)
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/d8c2/fep-d8c2.md">FEP-d8c2</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/d8c2">FEP-d8c2</a>
@@ -281,7 +281,7 @@ Metadata [RFC8414](https://www.ietf.org/rfc/rfc8414.txt).
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
