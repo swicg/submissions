@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Problem Details for ActivityPub
 Shortname: problem-details-for-activitypub
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/problem-details-for-activitypub/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/12
 Editor: Evan Prodromou, evan@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: ActivityPub is a RESTful API and HTTP-based protocol for standards-based social networking, but does not specify an error format. This document provides a profile of the Problem Details for HTTP APIs specification ([RFC 9457](https://www.rfc-editor.org/rfc/rfc9457.html)) for use with ActivityPub.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/c180/fep-c180.md">FEP-c180</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/c180">FEP-c180</a>
@@ -331,7 +331,7 @@ Some of the problem types in this document may reveal information about the serv
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
