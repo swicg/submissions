@@ -14,6 +14,10 @@ Example content:
 
 New material that has not been published elsewhere is also welcome here.
 
+Documents are published at https://swicg.github.io/submissions/ .
+
+An example submission is at https://swicg.github.io/submissions/example-submission/ .
+
 ## Submitting source material
 
 Source material should be submitted by the original author(s). The author should be a participant in the SocialCG.
