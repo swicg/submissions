@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Content License Metadata in ActivityPub
 Shortname: content-license-metadata-in-activitypub
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/content-license-metadata-in-activitypub/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/4
 Editor: Evan Prodromou, evanp@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: An explicit copyright license on ActivityPub content objects makes it easier to re-use and re-distribute content.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/6757/fep-6757.md">FEP-6757</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/6757">FEP-6757</a>
@@ -198,7 +198,7 @@ A client app using the ActivityPub API would use the value of the `preferredLice
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
