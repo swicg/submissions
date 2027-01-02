@@ -1,0 +1,45 @@
+<pre class="metadata">
+Title: Example Submission
+Shortname: example-submission
+Level: none
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/N
+Editor: Evan Prodromou, evan@socialwebfoundation.org, https://evanp.me/
+Repository: swicg/submissions
+Abstract: A skeleton that shows the structure and metadata a submission to the SocialCG Submissions repository should use.
+Boilerplate: syntax-abstract yes
+Markup Shorthands: markdown yes
+</pre>
+
+<div class="note">
+This document is an <em>example</em>. It is not a specification, and it does not define anything. Remove this note, and edit the text below, when adapting it for your own submission.
+</div>
+
+Introduction {#introduction}
+============
+
+Start with a short introduction. Say what this document covers, and who it is for. Link to any background material readers need, as a link to a term you build on, such as the [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-core/) `Object` type.
+
+Submissions should be written by the original author(s) of the material, who are [SocialCG participants](https://www.w3.org/community/socialcg/participants). Keep the tone factual; the chairs and committers will review before any of this becomes part of a Community Group Report.
+
+Conventions {#conventions}
+===========
+
+If your document defines conformance requirements, note the [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) key words here. Bikeshed's "Boilerplate: conformance yes" line in the metadata can add standard conformance language for you.
+
+Specification {#specification}
+=============
+
+Put the actual content of your submission here: document the properties, algorithms, processes, or other material you are providing. Use [definition lists](https://speced.github.io/bikeshed/#dfn-list), examples, and links to related work as appropriate.
+
+    "example": {
+      "@context": "https://www.w3.org/ns/activitystreams",
+      "type": "Note",
+      "content": "An example JSON-LD block, if your submission has examples."
+    }
+
+References and conformance hints {#bibliography-hints}
+=================================
+
+Bikeshed generates the references section automatically from the citations you use, as in this example: [[activitystreams-core]] and [[RFC2119]].
