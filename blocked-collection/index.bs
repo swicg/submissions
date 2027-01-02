@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Blocked Collection
 Shortname: blocked-collection
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/blocked-collection/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/3
 Editor: Evan Prodromou, evan@prodromou.name, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: Users need to review and revise the list of actors they have blocked. This FEP defines a new collection property, the Blocked Collection, which contains the actors that a user has blocked. It also defines a collection of `Block` activities, which can be used to undo blocks. Finally, it defines inverse properties for both collections, to aid in navigating between the collections and the actors that own them.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/c648/fep-c648.md">FEP-c648</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/c648">FEP-c648</a>
@@ -296,7 +296,7 @@ a `blocked` property in the `streams` collection of an actor, including the bloc
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
