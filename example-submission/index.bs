@@ -33,11 +33,15 @@ Specification {#specification}
 
 Put the actual content of your submission here: document the properties, algorithms, processes, or other material you are providing. Use [definition lists](https://speced.github.io/bikeshed/#dfn-list), examples, and links to related work as appropriate.
 
-    "example": {
+<div class="example" id="example-note">
+    <pre>
+    {
       "@context": "https://www.w3.org/ns/activitystreams",
       "type": "Note",
       "content": "An example JSON-LD block, if your submission has examples."
     }
+    </pre>
+</div>
 
 References and conformance hints {#bibliography-hints}
 =================================
