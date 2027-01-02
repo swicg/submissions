@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Inverse Properties Identifying Activities
 Shortname: inverse-properties-identifying-activities
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/inverse-properties-identifying-activities/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/8
 Editor: Evan Prodromou, evanp@socialwebfoundation.org, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: Finding the activities that affected an object can be complicated or impossible. These properties can help consumers answer questions about the lifecycle of an ActivityPub object.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/7bad/fep-7bad.md">FEP-7bad</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/7bad">FEP-7bad</a>
@@ -402,7 +402,7 @@ Publishers should consider privacy considerations when presenting these properti
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
