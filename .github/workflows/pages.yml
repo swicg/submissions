@@ -1,0 +1,65 @@
+name: Build and publish specifications
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      BIKESHED_VERSION: "9.0.0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.14"
+          python-version: "3.14"
+      - name: Build specifications and collect assets
+        env:
+          # Repo-local Bikeshed config registers the socialcg group and its
+          # header boilerplate; see .bikeshed/boilerplate/doctypes.kdl.
+          BIKESHED_CONFIG_DIR: ${{ github.workspace }}/.bikeshed
+        run: |
+          mkdir -p _site
+          for source in */index.bs; do
+            specification=${source%/index.bs}
+            mkdir -p "_site/$specification"
+            cp -R "$specification/." "_site/$specification/"
+            rm "_site/$specification/index.bs"
+            uvx --from "bikeshed==$BIKESHED_VERSION" bikeshed --die-on=warning spec "$source" "_site/$specification/index.html"
+          done
+          python3 .github/scripts/build-index.py _site
+          touch _site/.nojekyll
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
