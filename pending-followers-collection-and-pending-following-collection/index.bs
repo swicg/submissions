@@ -1,11 +1,11 @@
 <pre class="metadata">
 Title: Pending Followers Collection and Pending Following Collection
 Shortname: pending-followers-collection-and-pending-following-collection
-Status: LD
-Text Macro: LONGSTATUS Draft
-ED: https://evanp.github.io/activitypub-extensions/pending-followers-collection-and-pending-following-collection/
+Status: UD
+Group: socialcg
+ED: https://github.com/swicg/submissions/pull/11
 Editor: Evan Prodromou, evan@prodromou.name, https://evanp.me/
-Repository: evanp/activitypub-extensions
+Repository: swicg/submissions
 Abstract: This ActivityPub extension defines two collections, `pendingFollowers` and `pendingFollowing`, with which users can review and manage their pending follow requests.
 Status Text: This is a republished version of <a href="https://codeberg.org/fediverse/fep/src/branch/main/fep/4ccd/fep-4ccd.md">FEP-4ccd</a>, which has Draft status. The FEP repository remains the primary home for revisions. This edition converts the source to Bikeshed without changing its technical content.
 !FEP: <a href="https://w3id.org/fep/4ccd">FEP-4ccd</a>
@@ -305,7 +305,7 @@ For these reasons, publishers SHOULD NOT make the `pendingFollowers` and `pendin
 
 Copyright © 2026 Evan Prodromou. This edition is distributed under the
 [W3C Software and Document License (2023)](https://www.w3.org/copyright/software-license-2023/).
-The [full license text](https://evanp.github.io/activitypub-extensions/LICENSE)
+The [full license text](https://www.w3.org/copyright/software-license-2023/)
 is included in this publication. This edition includes material republished
 from the FEP identified above, with editorial changes for Bikeshed publication.
 The upstream FEP content remains available under its original CC0 dedication.
